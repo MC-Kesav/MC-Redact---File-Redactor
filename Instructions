@@ -1,0 +1,45 @@
+HOW TO START  (Windows 10 / 11)
+  1. Unzip this folder anywhere (for example your Desktop).
+  2. Double-click   1_INSTALL_FIRST_TIME.bat
+        - one time only, needs internet, takes a few minutes.
+        - if it says Python is missing, follow the on-screen steps
+          (install Python 3.12 and TICK "Add python.exe to PATH").
+  3. Double-click   2_START_MC_REDACT.bat       -> the app opens.
+  4. OPTIONAL: double-click   3_BUILD_EXE.bat
+        - creates a single file  "MC Redact.exe"  that you can copy to the
+          Desktop or another computer and double-click like any normal program.
+          (the .exe has to be built on a Windows computer, which is why this
+           step exists; it takes 5-15 minutes and the file is about 250 MB).
+
+
+USING THE APP  (5 steps down the left side)
+  1 Files            Add or drag-and-drop your documents.
+  2 Detection rules  Switch on what to find. Type client names / words to hide
+                     (one per line). Tip:  Ramesh Kumar => NAME
+  3 Replacement      Black box / blank / your own text / [PAN]-style label /
+                     X-mask (can keep the last 2 or 4 digits).
+  4 Preview & check  Press "Scan this file". Everything that will be hidden is
+                     highlighted. Un-tick anything that should stay visible.
+  5 Redact & export  Pick the folder, press "Redact all files".
+                     Then open the folder, export everything as a ZIP, or save
+                     a log (CSV) showing how many items were hidden.
+
+  Your original files are never changed - cleaned copies are saved with
+  "_redacted" added to the name.
+
+
+GOOD TO KNOW  (please read - this is a confidentiality tool)
+  * ALWAYS glance at the Preview and at the output before sending anything.
+    Automatic detection is very good but never perfect.
+  * Names of people / companies are NOT guessed automatically (except after
+    Mr / Mrs / Shri / "Name:" if you switch that rule on). Add them as keywords.
+  * Scanned pages and pictures are read with OCR. Blurry or tilted scans can be
+    misread - check the result. In scanned PDFs the page is rebuilt from the
+    cleaned picture, so the original scan is not hidden inside the file.
+  * In normal PDFs the text is truly REMOVED from the file, not just covered.
+  * Pictures placed INSIDE Word / PowerPoint files are not scanned.
+  * Old formats (.doc .xls .ppt .rtf): open them and "Save As" .docx / .xlsx / .pptx.
+  * Password-protected PDFs: remove the password first.
+  * "Also save a PDF copy" works for pictures, text files and (if Microsoft Word
+    is installed) Word files.
+  * Document properties such as author / company are wiped by default (Step 2).
