@@ -1,27 +1,47 @@
 # MC Redactor
+**Offline Python-Based File Redaction Utility**
 
-**An Offline Python-Based File Redaction Utility**
-
-MC Redactor is a Python-based desktop application designed to identify and redact confidential and personally identifiable information (PII) from documents across multiple file formats.
+MC Redactor is a Python-based desktop application that identifies and redacts confidential and personally identifiable information (PII) across multiple file formats.
 
 ### Key Features
-
-- **Multi-Format Support:** Process PDF, Excel, Word, PowerPoint and image files.
-- **Confidential Information Detection:** Identify PAN, TAN, GSTIN, Bank Account numbers, IFSC codes, email addresses, phone numbers and other predefined sensitive identifiers.
-- **Multiple Redaction Options:** Choose from different redaction methods based on your requirements.
-- **Preview Before Export:** Review redacted documents before saving.
+- **Multi-Format Support:** PDF, Excel, Word, PowerPoint and image files.
+- **Sensitive Data Detection:** PAN, TAN, GSTIN, bank account numbers, IFSC codes, email addresses, phone numbers and custom keywords.
+- **Flexible Redaction:** Blackout, blank, custom text, labels and partial masking.
+- **Preview & Export:** Review detected information before redaction and export.
 - **Batch Processing:** Process individual files or entire folders.
 
 ### Privacy & Security
+- **Completely Offline:** Files are processed locally without cloud uploads or external servers.
+- **Zero AI Intervention:** No external AI models or AI services are used for file access or processing. Detection relies on programmed rules and predefined patterns.
+- **Original Files Preserved:** Redacted copies are saved separately with `_redacted` appended to their filenames.
 
-- **Completely Offline:** All document processing takes place locally on your computer. No cloud uploads or external servers are involved.
-- **Zero AI Intervention:** No external AI models or AI services are used to access or process your files. Detection is performed using programmed rules and predefined patterns.
-- **Data Privacy:** Your documents remain within your local system during processing.
+---
 
-### Intended Use
+## Installation (Windows 10 / 11)
 
-Useful for auditors, Chartered Accountants, consultants, businesses and professionals who need to remove confidential information before sharing documents externally or uploading them to AI platforms.
+1. Extract the ZIP folder to your preferred location.
+2. Run `1_INSTALL_FIRST_TIME.bat` (one-time setup; internet required).
+   - Install Python 3.12 if prompted and enable **Add Python to PATH**.
+3. Run `2_START_MC_REDACT.bat` to launch the application.
+4. **Optional:** Run `3_BUILD_EXE.bat` to generate a standalone `MC Redact.exe` (Windows only; approximately 250 MB).
 
-**Note:** Always review the redacted output before sharing. Detection accuracy depends on document quality and format.
+## How to Use
+
+1. **Files:** Add documents or drag and drop files.
+2. **Detection Rules:** Enable detection categories and add custom names or keywords.
+3. **Replacement:** Select blackout, blank, custom text, labels or X-masking.
+4. **Preview & Check:** Scan files, review highlighted information and deselect items to retain.
+5. **Redact & Export:** Select the destination and export redacted files, a ZIP archive or a CSV processing log.
+
+## Important Notes
+
+- Always verify preview and exported files before sharing.
+- Person and company names generally require manual keyword entry.
+- OCR is used for scanned documents and images; poor-quality scans may affect accuracy.
+- Normal PDF text is removed, not merely visually covered.
+- Images embedded inside Word and PowerPoint files are not scanned.
+- Convert legacy formats (`.doc`, `.xls`, `.ppt`, `.rtf`) to supported modern formats before processing.
+- Password-protected PDFs must be unlocked before processing.
+- Document metadata (author/company) is removed by default through the detection settings.
 
 **MC Redactor | Offline File Redaction Utility**
